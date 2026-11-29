@@ -1,0 +1,605 @@
+{
+  "rss": {
+    "$": {
+      "xmlns:dc": "http://purl.org/dc/elements/1.1/",
+      "xmlns:content": "http://purl.org/rss/1.0/modules/content/",
+      "xmlns:atom": "http://www.w3.org/2005/Atom",
+      "version": "2.0",
+      "xmlns:media": "http://search.yahoo.com/mrss/"
+    },
+    "channel": {
+      "title": "BBC News",
+      "description": "BBC News - News Front Page",
+      "link": "https://www.bbc.co.uk/news",
+      "image": {
+        "url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
+        "title": "BBC News",
+        "link": "https://www.bbc.co.uk/news"
+      },
+      "generator": "RSS for Node",
+      "lastBuildDate": "Sun, 29 Nov 2026 09:39:55 GMT",
+      "atom:link": {
+        "$": {
+          "href": "https://feeds.bbci.co.uk/news/rss.xml",
+          "rel": "self",
+          "type": "application/rss+xml"
+        }
+      },
+      "copyright": "Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.",
+      "language": "en-gb",
+      "ttl": "15",
+      "item": [
+        {
+          "title": "Israeli leadership rivals begin talks to break election deadlock",
+          "description": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
+          "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 09:15:55 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+            }
+          }
+        },
+        {
+          "title": "Spaniards vote in general election with PM Sanchez in tight race",
+          "description": "Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister.",
+          "link": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cxvg29m9393do#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 08:04:28 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0e3f/live/f3500640-ebd7-11f1-99b6-a35a62fa4264.jpg"
+            }
+          }
+        },
+        {
+          "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+          "description": "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.",
+          "link": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 02:37:22 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee7a/live/0b4bb910-eba1-11f1-b583-3144d5b440d1.jpg"
+            }
+          }
+        },
+        {
+          "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+          "description": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+          "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 08:54:20 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f571/live/48c622e0-eb7d-11f1-8cf6-ff91d893adb6.jpg"
+            }
+          }
+        },
+        {
+          "title": "The Beach Boys co-founder Mike Love dies aged 85",
+          "description": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+          "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 08:19:37 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acde/live/52d23ab0-ebc5-11f1-8b7e-09979670a972.jpg"
+            }
+          }
+        },
+        {
+          "title": "November to end with heavy rain but drought continues into winter for many",
+          "description": "The Met Office has issued yellow weather warnings for some western parts of the country into the new week.",
+          "link": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 00:54:39 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eec7/live/f72abff0-eb49-11f1-867f-2ba50c8646d5.png"
+            }
+          }
+        },
+        {
+          "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+          "description": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
+          "link": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 00:06:11 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f9c/live/e8884040-ea76-11f1-99b6-a35a62fa4264.jpg"
+            }
+          }
+        },
+        {
+          "title": "The backlash over 'fake' assistance dogs",
+          "description": "More people are using medical assistance dogs - but it's creating tensions",
+          "link": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 00:42:38 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9987/live/5a161540-ea61-11f1-a094-5fdc692f3e33.jpg"
+            }
+          }
+        },
+        {
+          "title": "'They just kept killing': Ex-president's murder trial re-opens memories of violent drug war",
+          "description": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+          "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 28 Nov 2026 23:14:55 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
+            }
+          }
+        },
+        {
+          "title": "The Christmas menu 2026 makeover - from picky bits to pistachio tiramisu",
+          "description": "Vol-au-vents are back, tiramisu is rivalling trifle and lobster is no longer reserved for special occasions. From nostalgic party food to affordable luxury ingredients, these are the festive food trends shaping Christmas celebrations this year",
+          "link": "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 00:33:05 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7458/live/37dfd2b0-ea73-11f1-a828-d384c0290f6b.jpg"
+            }
+          }
+        },
+        {
+          "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+          "description": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
+          "link": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo#3",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 28 Nov 2026 22:03:14 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffe0/live/38201be0-eb77-11f1-8286-4ffb05aaf6ea.jpg"
+            }
+          }
+        },
+        {
+          "title": "The Papers: 'Harry meets King' and 'Plea to vax kids'",
+          "description": "Prince Harry makes \"secret visit alone\" to King Charles and a plea to vaccinate children lead Sunday's papers.",
+          "link": "https://www.bbc.co.uk/news/articles/c5kg7zdjr8k0o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c5kg7zdjr8k0o#3",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 05:23:26 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1ff/live/1521a0f0-eb81-11f1-a094-5fdc692f3e33.jpg"
+            }
+          }
+        },
+        {
+          "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+          "description": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
+          "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo#3",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 09:34:00 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f133/live/a42ff670-eb4a-11f1-867f-2ba50c8646d5.jpg"
+            }
+          }
+        },
+        {
+          "title": "Pupils to learn financial literacy and how to spot misinformation",
+          "description": "The national curriculum overhaul will also see compulsory citizenship lessons for primary school pupils.",
+          "link": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o#3",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 00:28:45 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/230d/live/2166ce90-eb76-11f1-8090-899b04cabb99.jpg"
+            }
+          }
+        },
+        {
+          "title": "Glampsite owner who tried to block neighbours from using driveway loses appeal",
+          "description": "The argument over a shared driveway racked up £135,000 in legal bills.",
+          "link": "https://www.bbc.co.uk/news/articles/cmd61nzx88zeo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cmd61nzx88zeo#3",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 07:12:38 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1301/live/d24eb170-ea4d-11f1-99a1-253766e7ad8b.jpg"
+            }
+          }
+        },
+        {
+          "title": "Ministers consider new funding to support terror victims",
+          "description": "The PM has promised to improve financial support offered to victims, with a new compensation scheme as one option.",
+          "link": "https://www.bbc.co.uk/news/articles/cmrlgzx8dw3jo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cmrlgzx8dw3jo#3",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 00:00:29 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1d9/live/52def950-ea6f-11f1-a828-d384c0290f6b.jpg"
+            }
+          }
+        },
+        {
+          "title": "Binmen save man’s life after he accidentally cuts arm on tin",
+          "description": "Jack Moxon was putting out his recycling when he cut his wrist, causing significant blood loss.",
+          "link": "https://www.bbc.co.uk/news/articles/cqwy4n4ykr7po?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cqwy4n4ykr7po#4",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 26 Nov 2026 06:26:42 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac97/live/e69490d0-e969-11f1-890b-8f3870790137.jpg"
+            }
+          }
+        },
+        {
+          "title": "Friends were wary of me holidaying with my ex's former wife and kids - but our blended family works",
+          "description": "Expert tips on how to get along with the mums and dads of your child's half-siblings.",
+          "link": "https://www.bbc.co.uk/news/articles/c617kj1j1x4jo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c617kj1j1x4jo#4",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Mon, 23 Nov 2026 14:30:04 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38bb/live/f8973da0-e72a-11f1-914b-6d226d813a52.jpg"
+            }
+          }
+        },
+        {
+          "title": "Fireball steals the show during Thanksgiving drone display",
+          "description": "The glowing object was captured on video as holiday-themed drones illuminated the night sky.",
+          "link": "https://www.bbc.co.uk/news/videos/c6n4e3yypylxo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/videos/c6n4e3yypylxo#4",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 26 Nov 2026 16:18:30 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfc7/live/da987b80-e9b3-11f1-a094-5fdc692f3e33.jpg"
+            }
+          }
+        },
+        {
+          "title": "The nail salon 'fully booked' with men for masculinity challenge",
+          "description": "Hundreds sign up to have their nails painted for campaign to get men talking about mental health.",
+          "link": "https://www.bbc.co.uk/news/articles/cmlyedg571q6o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cmlyedg571q6o#4",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Fri, 27 Nov 2026 11:27:43 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0e6/live/12152f60-e980-11f1-bb43-d1b6102e3b60.jpg"
+            }
+          }
+        },
+        {
+          "title": "Download now",
+          "description": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+          "link": "https://www.bbc.co.uk/news/10628994?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/10628994#6",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Wed, 30 Apr 2025 14:04:28 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf6/live/d1e71250-9509-11ee-8df3-1d2983d8814f.png"
+            }
+          }
+        },
+        {
+          "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+          "description": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno#9",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 28 Nov 2026 19:36:59 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/335a/live/c5e0aaf0-eb5c-11f1-9cf7-135cfa88f02c.jpg"
+            }
+          }
+        },
+        {
+          "title": "Pochettino's Man Utd in crisis after Brentford battering",
+          "description": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo#9",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 28 Nov 2026 20:00:15 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70d2/live/05850bc0-eb5c-11f1-a094-5fdc692f3e33.jpg"
+            }
+          }
+        },
+        {
+          "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
+          "description": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
+          "link": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do#9",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 06:25:57 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fd3/live/6ef6dfc0-ea67-11f1-a828-d384c0290f6b.jpg"
+            }
+          }
+        },
+        {
+          "title": "Humbling defeat will help England's continued progress",
+          "description": "In his latest BBC Sport column, World Cup winner Matt Dawson reflects on England's Nations Championship campaign, after they finished with a defeat by New Zealand.",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqx2wjpxj3gpo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/rugby-union/articles/cqx2wjpxj3gpo#9",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 29 Nov 2026 08:46:35 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec8a/live/e4531aa0-f1de-11ef-9e61-71ee71f26eb1.png"
+            }
+          }
+        },
+        {
+          "title": "Kabayel stops injured Hysa to retain heavyweight title",
+          "description": "Agit Kabayel retains his WBC heavyweight world title with a bizarre second-round stoppage of Nelson Hysa - who appeared to injure his elbow - in Dusseldorf.",
+          "link": "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/boxing/articles/c60md4xz4r0eo#9",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 28 Nov 2026 23:28:16 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31a3/live/3cd08af0-eb7f-11f1-b171-495523faa2a9.jpg"
+            }
+          }
+        },
+        {
+          "title": "Pochettino's Man Utd in crisis after Brentford battering",
+          "description": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo#10",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 28 Nov 2026 20:00:15 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70d2/live/05850bc0-eb5c-11f1-a094-5fdc692f3e33.jpg"
+            }
+          }
+        },
+        {
+          "title": "Longstaff scores twice as Leeds stay in hunt for Europe",
+          "description": "Sean Longstaff scores two goals and sets up another as Leeds United cruises past Coventry City to boost their hopes of playing European football next season.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro#10",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 28 Nov 2026 20:00:12 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5624/live/19946ec0-eb5d-11f1-99b6-a35a62fa4264.jpg"
+            }
+          }
+        },
+        {
+          "title": "Ipswich and Villa extend winless runs with draw",
+          "description": "Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o#10",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 28 Nov 2026 20:00:03 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/544b/live/608107e0-eb61-11f1-99b6-a35a62fa4264.jpg"
+            }
+          }
+        },
+        {
+          "title": "Gibbs-White scores twice as Forest beat struggling Chelsea",
+          "description": "Igor Jesus' stunning volley and two goals from Morgan Gibbs-White help Nottingham Forest beat a struggling Chelsea side, who lose their third Premier League game in a row.",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o#10",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Fri, 27 Nov 2026 22:30:22 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70aa/live/6d1cc8f0-eab1-11f1-a094-5fdc692f3e33.jpg"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

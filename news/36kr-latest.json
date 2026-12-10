@@ -17,7 +17,7 @@
         "link": "https://www.bbc.co.uk/news"
       },
       "generator": "RSS for Node",
-      "lastBuildDate": "Wed, 09 Dec 2026 12:16:10 GMT",
+      "lastBuildDate": "Thu, 10 Dec 2026 14:58:41 GMT",
       "atom:link": {
         "$": {
           "href": "https://feeds.bbci.co.uk/news/rss.xml",
@@ -30,477 +30,439 @@
       "ttl": "15",
       "item": [
         {
-          "title": "Iran in public shutdown over flu outbreak and gas shortages",
-          "description": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-          "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "title": "Eritrean nationals blocked from visiting UK after row over migrant returns",
+          "description": "This is the first time the UK has used a blanket visa suspension against an entire country - the Home Office says it is in response to the Eritrean government’s refusal to \"take back criminals and failed asylum seekers\".",
+          "link": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
           "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o#1",
+            "_": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o#1",
             "$": {
               "isPermaLink": "false"
             }
           },
-          "pubDate": "Wed, 09 Dec 2026 07:55:55 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35db/live/8085d050-f3a6-11f1-99b6-a35a62fa4264.jpg"
-            }
-          }
-        },
-        {
-          "title": "Man charged with spying on UK Foreign Office staff for Iran",
-          "description": "It is alleged he carried out surveillance on Foreign Office staff for Iran.",
-          "link": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo#1",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 10:03:44 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5ab/live/8e64b620-f3ae-11f1-99a1-253766e7ad8b.jpg"
-            }
-          }
-        },
-        {
-          "title": "TikTok first company to be fined under Australia's social media ban",
-          "description": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
-          "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o#1",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 11:01:36 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de64/live/a181b090-f3b4-11f1-a20d-45780e565f8f.jpg"
-            }
-          }
-        },
-        {
-          "title": "Three charged with murder of woman hit by brick on bus",
-          "description": "Three teenagers are charged with murder after a woman was killed by a brick thrown at a bus.",
-          "link": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cw24e2gelnpqo#1",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 12:11:36 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7279/live/2788d780-f3ac-11f1-a094-5fdc692f3e33.jpg"
-            }
-          }
-        },
-        {
-          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-          "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o#1",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 09:49:37 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg"
-            }
-          }
-        },
-        {
-          "title": "Two charged after girl, 11, dies crossing Channel",
-          "description": "The men are expected to appear at Margate Magistrates' Court on Wednesday.",
-          "link": "https://www.bbc.co.uk/news/articles/cm2kl3zyyyp2o?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cm2kl3zyyyp2o#1",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 12:01:25 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b66/live/d2376260-efff-11f1-9413-21c989950c18.jpg"
-            }
-          }
-        },
-        {
-          "title": "Burnham's Man City disclosures held up by fears of missing meetings",
-          "description": "Concerns that some of the PM's dealings with the club were still missing has delayed publication.",
-          "link": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo#1",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 08:59:27 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/379f/live/d6f72d80-f3a6-11f1-a094-5fdc692f3e33.jpg"
-            }
-          }
-        },
-        {
-          "title": "Boy, 14, denied mental health support before committing murder",
-          "description": "A review finds bodies do not always work as closely as they should in dealing with violent children.",
-          "link": "https://www.bbc.co.uk/news/articles/cmx201pdjvevo?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cmx201pdjvevo#1",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 10:00:04 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff20/live/c4d32790-f328-11f1-be71-e7f20e05de79.png"
-            }
-          }
-        },
-        {
-          "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-          "description": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
-          "link": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o#1",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 05:54:58 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e660/live/6210b010-f39a-11f1-99b6-a35a62fa4264.png"
-            }
-          }
-        },
-        {
-          "title": "Hacking suspects face online curbs in UK cyber crime action plan",
-          "description": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
-          "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/c962prvj77pmo#1",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 10:44:41 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/959c/live/923c4d30-f3bd-11f1-a094-5fdc692f3e33.jpg"
-            }
-          }
-        },
-        {
-          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-          "description": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night. ",
-          "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo#1",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 10:33:42 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg"
-            }
-          }
-        },
-        {
-          "title": "'It took over my brain': The hidden impact of neighbour noise",
-          "description": "More than 340 people are prosecuted for noise offences in last five years, an investigation finds.",
-          "link": "https://www.bbc.co.uk/news/articles/cm5y5y1y70wko?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cm5y5y1y70wko#2",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 02:08:18 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cebd/live/d2552ca0-f3ba-11f1-99b6-a35a62fa4264.jpg"
-            }
-          }
-        },
-        {
-          "title": "How Bellingham is building a brand beyond the game",
-          "description": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand Bellingham become? \n",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o#2",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 08:26:17 GMT",
+          "pubDate": "Thu, 10 Dec 2026 13:12:27 GMT",
           "media:thumbnail": {
             "$": {
               "width": "240",
               "height": "134",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ec/live/870c6160-f31e-11f1-b94d-ad6c8e568ee6.jpg"
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30fe/live/86c32970-f489-11f1-82ed-d7a9ea026b70.png"
             }
           }
         },
         {
-          "title": "Are you one of the millions who will get a £10 Christmas bonus?",
-          "description": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
-          "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+          "title": "Flu cases in hospital hit record high as NHS warns of tough winter",
+          "description": "The number of patients in hospital in England with flu has hit 5,793 – the highest since 2021.",
+          "link": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss",
           "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo#2",
+            "_": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o#1",
             "$": {
               "isPermaLink": "false"
             }
           },
-          "pubDate": "Wed, 09 Dec 2026 00:00:11 GMT",
+          "pubDate": "Thu, 10 Dec 2026 14:31:08 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d139/live/e6cfa2e0-f47e-11f1-8108-0b67f345a19a.png"
+            }
+          }
+        },
+        {
+          "title": "Apprentice star made 'millions' selling unproven treatment for illness and disease",
+          "description": "Experts reject Jessica Cunningham's claim that Belief Coding is \"science backed\".",
+          "link": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 00:54:07 GMT",
           "media:thumbnail": {
             "$": {
               "width": "240",
               "height": "134",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ded3/live/f4782b60-f352-11f1-8968-a1a462b8c8fa.jpg"
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/126d/live/9d103f50-a84a-11f1-80f8-c33181935c5a.png"
             }
           }
         },
         {
-          "title": "AOC puts White House ambitions on hold with safer bet on Senate run",
-          "description": "A Senate campaign is a gamble nonetheless, one that offers a window into her political calculations.",
-          "link": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss",
+          "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+          "description": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+          "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
           "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno#2",
+            "_": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o#1",
             "$": {
               "isPermaLink": "false"
             }
           },
-          "pubDate": "Tue, 08 Dec 2026 20:07:00 GMT",
+          "pubDate": "Thu, 10 Dec 2026 10:55:51 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cb7/live/12b4aec0-f478-11f1-a177-cdd300155b36.jpg"
+            }
+          }
+        },
+        {
+          "title": "UK life expectancy at highest-ever level but north-south divide widens",
+          "description": "New data says UK women will on average live for 83 years and men 79, although people born in Glasgow and Blackpool are set to have shorter lives.",
+          "link": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 14:04:30 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a9e/live/54feed50-f49a-11f1-a11e-7d1d67700488.jpg"
+            }
+          }
+        },
+        {
+          "title": "2027 predicted to be world's hottest year on record, says Met Office",
+          "description": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
+          "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 00:31:09 GMT",
           "media:thumbnail": {
             "$": {
               "width": "240",
               "height": "134",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7de4/live/08963dc0-f33b-11f1-bf02-8d4190b3cf30.jpg"
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7603/live/b25a8f20-f401-11f1-a443-271e54337b63.png"
             }
           }
         },
         {
-          "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-          "description": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
-          "link": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+          "title": "Why Met Office scientists are ‘truly shocked’ by record 2027 heat forecast",
+          "description": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
+          "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
           "guid": {
-            "_": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po#2",
+            "_": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#1",
             "$": {
               "isPermaLink": "false"
             }
           },
-          "pubDate": "Tue, 08 Dec 2026 22:09:55 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/933d/live/fe438360-f31b-11f1-99a1-253766e7ad8b.jpg"
-            }
-          }
-        },
-        {
-          "title": "What we know about Burnham's meetings with Man City",
-          "description": "The number of meetings Andy Burnham had with the scandal-hit club may be about to become clear.",
-          "link": "https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cjg46p5vzpgyo#2",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Tue, 08 Dec 2026 17:30:38 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61e8/live/059e20b0-bdb7-11f1-bc2e-018d645d8d21.jpg"
-            }
-          }
-        },
-        {
-          "title": "Weddings at Stonehenge - exciting or disrespectful?",
-          "description": "English Heritage will allow couples to book legal civil ceremonies at the site from 1January.",
-          "link": "https://www.bbc.co.uk/news/articles/c85y1rwwv3p0o?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/c85y1rwwv3p0o#2",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 06:43:00 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad58/live/3d8a6e00-f333-11f1-bdf3-0bcad70d3196.png"
-            }
-          }
-        },
-        {
-          "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-          "description": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
-          "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o#4",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 06:45:37 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd73/live/7a4b72f0-f24b-11f1-a094-5fdc692f3e33.jpg"
-            }
-          }
-        },
-        {
-          "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-          "description": "Some 14,000 travellers in Japan's airports were affected by the outages linked to the aviation services provider.",
-          "link": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o#4",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 10:23:58 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bd6/live/7240fac0-f3b4-11f1-a20d-45780e565f8f.jpg"
-            }
-          }
-        },
-        {
-          "title": "More universities at risk of going bust, report says",
-          "description": "The National Audit Office says 44,000 students are at institutions that could fold within a year",
-          "link": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/c9n70pm77246o#4",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 01:14:35 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5528/live/8c38b4c0-f3b6-11f1-99b6-a35a62fa4264.jpg"
-            }
-          }
-        },
-        {
-          "title": "Burnham to hold cross-party talks on social care ahead of review",
-          "description": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo#4",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 10:55:20 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/392a/live/9ae2d540-f37b-11f1-99b6-a35a62fa4264.jpg"
-            }
-          }
-        },
-        {
-          "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-          "description": "Water pollution tests carried out along the Thames show E.coli spikes over the last year. ",
-          "link": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo#4",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 01:21:51 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2759/live/ab6f01f0-f39d-11f1-99a1-253766e7ad8b.jpg"
-            }
-          }
-        },
-        {
-          "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
-          "description": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-          "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo#4",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 07:34:38 GMT",
+          "pubDate": "Thu, 10 Dec 2026 11:22:42 GMT",
           "media:thumbnail": {
             "$": {
               "width": "240",
               "height": "134",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db56/live/bfd01190-f355-11f1-8968-a1a462b8c8fa.jpg"
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2583/live/a9dacd80-f486-11f1-82ed-d7a9ea026b70.jpg"
             }
           }
         },
         {
-          "title": "Scotland's climate risk outpacing preparedness, advisors warn",
-          "description": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat.",
-          "link": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
+          "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+          "description": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+          "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
           "guid": {
-            "_": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o#4",
+            "_": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo#1",
             "$": {
               "isPermaLink": "false"
             }
           },
-          "pubDate": "Wed, 09 Dec 2026 06:04:41 GMT",
+          "pubDate": "Thu, 10 Dec 2026 14:17:21 GMT",
           "media:thumbnail": {
             "$": {
               "width": "240",
               "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3070/live/6204a190-f32b-11f1-99a1-253766e7ad8b.jpg"
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg"
+            }
+          }
+        },
+        {
+          "title": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war",
+          "description": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+          "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 13:44:50 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d746/live/8a5fd0d0-f48c-11f1-95e4-7551c3b45a6e.jpg"
+            }
+          }
+        },
+        {
+          "title": "Is it safe for teens to lift weights? What the evidence says",
+          "description": "A look at why gyms impose restrictions on under 16s - and whether the rules are justified.",
+          "link": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 01:27:35 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a701/live/c38020c0-f493-11f1-8195-9b194497d3ab.jpg"
+            }
+          }
+        },
+        {
+          "title": "'Just a brilliant broadcaster': Ian Robertson remembered by his successor",
+          "description": "Former BBC rugby union correspondent Ian Robertson's instinctive feel for words to fit the occasion was matched by his genorosity to his colleagues away from the microphone says his successor Chris Jones",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 11:43:26 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6388/live/5e327580-f48c-11f1-95e4-7551c3b45a6e.jpg"
+            }
+          }
+        },
+        {
+          "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
+          "description": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+          "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Wed, 09 Dec 2026 23:05:22 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg"
+            }
+          }
+        },
+        {
+          "title": "Why this super El Niño is raising new questions about our changing climate",
+          "description": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+          "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 00:27:23 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caa3/live/e2ee8240-f3e8-11f1-8195-9b194497d3ab.jpg"
+            }
+          }
+        },
+        {
+          "title": "What Germany's far-right AfD can do with its new power in east",
+          "description": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+          "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 00:26:50 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/278e/live/3f9cd330-f3f7-11f1-a443-271e54337b63.jpg"
+            }
+          }
+        },
+        {
+          "title": "Fake £21 foundation left a burning rash minutes after applying it. Here's how to avoid fakes",
+          "description": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes. ",
+          "link": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 12:03:26 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e710/live/29b93c70-f4a6-11f1-8195-9b194497d3ab.png"
+            }
+          }
+        },
+        {
+          "title": "GCHQ reveals code-cracking challenge in this year's Christmas card",
+          "description": "Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles released by the intelligence agency.",
+          "link": "https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c5m2lppz194no#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 01:33:05 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3f9/live/fd5353c0-f3db-11f1-b3ea-7d6e4c523b25.jpg"
+            }
+          }
+        },
+        {
+          "title": "Burnham says BBC funding leaks were unfortunate but could help shape plans ",
+          "description": "The government is set to publish a white paper on the future funding of the BBC next week.",
+          "link": "https://www.bbc.co.uk/news/articles/ckqx51e1prvgo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/ckqx51e1prvgo#4",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 14:19:10 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d99/live/7fa8e020-f49e-11f1-9cf6-916ee17e48f6.png"
+            }
+          }
+        },
+        {
+          "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
+          "description": "The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.",
+          "link": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo#4",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 10:28:52 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/f1fe8d70-f492-11f1-8195-9b194497d3ab.jpg"
+            }
+          }
+        },
+        {
+          "title": "ChatGPT spots man is suffering a stroke in chat about tech support",
+          "description": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+          "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o#4",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 11:32:50 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42b9/live/4c941d10-f48c-11f1-8195-9b194497d3ab.jpg"
+            }
+          }
+        },
+        {
+          "title": "Auschwitz survivor Ginette Kolinka dies aged 101",
+          "description": "She devoted the later part of her life to educating younger generations about the Holocaust.",
+          "link": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o#4",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 11:11:34 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdcc/live/b5e7f700-f482-11f1-aca7-67635249aad1.jpg"
+            }
+          }
+        },
+        {
+          "title": "Watch: A close-up look at the Turner Prize hopefuls before arts award ceremony",
+          "description": "The BBC's culture editor Katie Razzall went to have a look at the artworks, which are on display at the Middlesbrough Institute of Modern Art.",
+          "link": "https://www.bbc.co.uk/news/videos/c6dj177rn2y8o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/videos/c6dj177rn2y8o#4",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 04:55:22 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0440/live/94686d90-f260-11f1-96a0-edd3735fea89.jpg"
+            }
+          }
+        },
+        {
+          "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+          "description": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+          "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo#4",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 11:20:41 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d538/live/f47af690-f47b-11f1-a84a-317f12e8f123.jpg"
+            }
+          }
+        },
+        {
+          "title": "Strictly Come Dancing's Neil Jones to leave show after 11 series",
+          "description": "He is one of the show's longest-serving professional dancers and will bow out in this year's Christmas special.",
+          "link": "https://www.bbc.co.uk/news/articles/c69vw2ek217do?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c69vw2ek217do#4",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 11:35:03 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d32/live/282e83f0-f489-11f1-82ed-d7a9ea026b70.jpg"
             }
           }
         },
@@ -543,154 +505,135 @@
           }
         },
         {
-          "title": "Comedy road trip chaos brings together an unlikely duo",
-          "description": "Stars Steve Martin and John Candy. Two-mismatched travellers try to get home for the hols",
-          "link": "https://www.bbc.co.uk/iplayer/episode/m002mqz1/planes-trains-and-automobiles?at_mid=Y5VovQFaZh&at_campaign=Planes_Trains_and_Automobiles&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002mqz1&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Planes_Trains_and_Automobiles&at_bbc_team=BBC",
+          "title": "Boos turn to cheers for Cummins before NZ dig in",
+          "description": "Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.",
+          "link": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&at_campaign=rss",
           "guid": {
-            "_": "https://www.bbc.co.uk/iplayer/episode/m002mqz1/planes-trains-and-automobiles?at_mid=Y5VovQFaZh&at_campaign=Planes_Trains_and_Automobiles&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002mqz1&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Planes_Trains_and_Automobiles&at_bbc_team=BBC#7",
+            "_": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro#8",
             "$": {
               "isPermaLink": "false"
             }
           },
-          "pubDate": "Sat, 05 Dec 2026 01:00:11 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cef/live/7cbe4700-ee82-11f1-99b6-a35a62fa4264.jpg"
-            }
-          }
-        },
-        {
-          "title": "Boos for Australia captain Cummins as Clayton makes century on debut",
-          "description": "Captain Pat Cummins is booed by parts of the Australian crowd in the first Test against New Zealand on his first appearance since the sandpapergate scandal reignited.",
-          "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko#8",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 10:38:24 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d321/live/ace65980-f3ba-11f1-99a1-253766e7ad8b.jpg"
-            }
-          }
-        },
-        {
-          "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
-          "description": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o#8",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 10:22:54 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64a5/live/8b602f10-f3b6-11f1-a20d-45780e565f8f.jpg"
-            }
-          }
-        },
-        {
-          "title": "Joshua respects Fury but they'll never be friends - Hearn",
-          "description": "In his BBC Sport column, promoter Eddie Hearn discusses Anthony Joshua's emotional training camp, rivalry with Tyson Fury and retirement plans.",
-          "link": "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/sport/boxing/articles/c50md2vg8wd2o#8",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 08:17:28 GMT",
+          "pubDate": "Thu, 10 Dec 2026 10:30:37 GMT",
           "media:thumbnail": {
             "$": {
               "width": "240",
               "height": "134",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c31/live/158e35e0-f30a-11f1-8191-6d0139148463.jpg"
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3a/live/97b13b20-f47d-11f1-a11e-7d1d67700488.jpg"
             }
           }
         },
         {
-          "title": "The friends who risked a house deposit on radio rights after sandpapergate",
-          "description": "How three Australians bet a house deposit and an overheating mobile phone on a cricket series nobody else wanted in the aftermath of 'sandpapergate'.",
-          "link": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss",
+          "title": "Fury v Joshua - heavyweight title fight predictions",
+          "description": "Boxing stars and pundits predict who will come out on top when Tyson Fury and Anthony Joshua finally meet in their long-awaited heavyweight showdown.",
+          "link": "https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss",
           "guid": {
-            "_": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#8",
+            "_": "https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o#8",
             "$": {
               "isPermaLink": "false"
             }
           },
-          "pubDate": "Wed, 09 Dec 2026 06:34:19 GMT",
+          "pubDate": "Thu, 10 Dec 2026 09:46:51 GMT",
           "media:thumbnail": {
             "$": {
               "width": "240",
               "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca28/live/392319f0-efca-11f1-99b6-a35a62fa4264.jpg"
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0be0/live/49489ad0-f3f8-11f1-a443-271e54337b63.jpg"
             }
           }
         },
         {
-          "title": "How Bellingham is building a brand beyond the game",
-          "description": "Jude Bellingham is developing a commercial identity that is becoming almost as significant as his footballing reputation. So just how big could his brand Bellingham become? \n",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o?at_medium=RSS&at_campaign=rss",
+          "title": "England told to stay vigilant after armed robbery near hotel",
+          "description": "England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.",
+          "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss",
           "guid": {
-            "_": "https://www.bbc.co.uk/sport/football/articles/cqgm32d90y48o#8",
+            "_": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo#8",
             "$": {
               "isPermaLink": "false"
             }
           },
-          "pubDate": "Wed, 09 Dec 2026 08:26:17 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "134",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ec/live/870c6160-f31e-11f1-b94d-ad6c8e568ee6.jpg"
-            }
-          }
-        },
-        {
-          "title": "Raducanu set for Grand Slam return in Australia",
-          "description": "Former British number one Emma Raducanu is named on the entry list for the Australian Open in January.",
-          "link": "https://www.bbc.co.uk/sport/tennis/articles/c3vg2zlj5yzvo?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/sport/tennis/articles/c3vg2zlj5yzvo#8",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 10:36:09 GMT",
-          "media:thumbnail": {
-            "$": {
-              "width": "240",
-              "height": "134",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c436/live/467d7610-f3ba-11f1-b002-47edb454bc46.jpg"
-            }
-          }
-        },
-        {
-          "title": "What xG tells us about how well Premier League teams are playing",
-          "description": "Which teams are actually playing well and who is in relegation trouble? BBC Sport examines xG in the Premier League to find out.",
-          "link": "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o?at_medium=RSS&at_campaign=rss",
-          "guid": {
-            "_": "https://www.bbc.co.uk/sport/football/articles/c8wy521e9p62o#8",
-            "$": {
-              "isPermaLink": "false"
-            }
-          },
-          "pubDate": "Wed, 09 Dec 2026 08:24:05 GMT",
+          "pubDate": "Thu, 10 Dec 2026 13:44:16 GMT",
           "media:thumbnail": {
             "$": {
               "width": "240",
               "height": "135",
-              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611c/live/79b625d0-f311-11f1-88b9-059a8c8889e3.jpg"
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a3c/live/0678b4a0-f49e-11f1-9cf6-916ee17e48f6.jpg"
+            }
+          }
+        },
+        {
+          "title": "Ainslie to helm final GB America's Cup challenge",
+          "description": "Sir Ben Ainslie will make a final attempt to win a first America's Cup for Great Britain in 2027, announcing he will co-helm the boat of his GB1 team.",
+          "link": "https://www.bbc.co.uk/sport/sailing/articles/cqglr3xp4r5ko?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/sailing/articles/cqglr3xp4r5ko#8",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 13:00:43 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7afd/live/9ea24300-f493-11f1-95e4-7551c3b45a6e.jpg"
+            }
+          }
+        },
+        {
+          "title": "'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press",
+          "description": "Tactics: How Real Madrid beat Arsenal in Champions League.",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o#8",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 13:47:11 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3613/live/a71413c0-f483-11f1-aca7-67635249aad1.jpg"
+            }
+          }
+        },
+        {
+          "title": "'Just a brilliant broadcaster living in the moment' - Robertson by his successor",
+          "description": "Former BBC rugby union correspondent Ian Robertson's instinctive feel for words to fit the occasion was matched by his genorosity to his colleagues away from the microphone says his successor Chris Jones",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/rugby-union/articles/cw30gyq11q15o#8",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 11:43:26 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6388/live/5e327580-f48c-11f1-95e4-7551c3b45a6e.jpg"
+            }
+          }
+        },
+        {
+          "title": "'I wanted to be perfect... sport's not like that'",
+          "description": "How Archie McParland overcame serious injury to enjoy a breakthrough year for Northampton Saints and England.",
+          "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crvg2003v63yo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/rugby-union/articles/crvg2003v63yo#8",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 10 Dec 2026 08:20:16 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f71c/live/a5d62ce0-f3d0-11f1-a11e-7d1d67700488.png"
             }
           }
         }

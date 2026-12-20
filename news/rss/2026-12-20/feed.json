@@ -1,0 +1,643 @@
+{
+  "rss": {
+    "$": {
+      "xmlns:dc": "http://purl.org/dc/elements/1.1/",
+      "xmlns:content": "http://purl.org/rss/1.0/modules/content/",
+      "xmlns:atom": "http://www.w3.org/2005/Atom",
+      "version": "2.0",
+      "xmlns:media": "http://search.yahoo.com/mrss/"
+    },
+    "channel": {
+      "title": "BBC News",
+      "description": "BBC News - News Front Page",
+      "link": "https://www.bbc.co.uk/news",
+      "image": {
+        "url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
+        "title": "BBC News",
+        "link": "https://www.bbc.co.uk/news"
+      },
+      "generator": "RSS for Node",
+      "lastBuildDate": "Sun, 20 Dec 2026 07:24:10 GMT",
+      "atom:link": {
+        "$": {
+          "href": "https://feeds.bbci.co.uk/news/rss.xml",
+          "rel": "self",
+          "type": "application/rss+xml"
+        }
+      },
+      "copyright": "Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.",
+      "language": "en-gb",
+      "ttl": "15",
+      "item": [
+        {
+          "title": "Briefings against King over Lords plan must stop, says No 10 ",
+          "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+          "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 19 Dec 2026 23:21:26 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg"
+            }
+          }
+        },
+        {
+          "title": "Dozens injured as Israel anti-government protests turn violent",
+          "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+          "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 20 Dec 2026 05:48:41 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg"
+            }
+          }
+        },
+        {
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "description": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025. ",
+          "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 20 Dec 2026 04:15:07 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg"
+            }
+          }
+        },
+        {
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 19 Dec 2026 17:22:40 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
+            }
+          }
+        },
+        {
+          "title": "Strictly Come Dancing crowns its latest winner ",
+          "description": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+          "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 19 Dec 2026 21:49:01 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f3/live/4df56ab0-fbf3-11f1-b462-6bbda1ac84cb.jpg"
+            }
+          }
+        },
+        {
+          "title": "King's Christmas message to come from Highgrove for first time",
+          "description": "The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas.",
+          "link": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c617478zl2q8o#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 19 Dec 2026 22:02:29 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bce3/live/afa1fc30-fbbf-11f1-9370-d5018922a27d.jpg"
+            }
+          }
+        },
+        {
+          "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+          "description": "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.",
+          "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cq98x89164weo#1",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 19 Dec 2026 17:16:57 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c341/live/42040430-fbc3-11f1-83aa-1be806eb3ef7.png"
+            }
+          }
+        },
+        {
+          "title": "Discovering birdsong's secret language during my painful year",
+          "description": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+          "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 20 Dec 2026 00:17:49 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/8eabfb90-fa41-11f1-857b-116d6e26972c.jpg"
+            }
+          }
+        },
+        {
+          "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
+          "description": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
+          "link": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 20 Dec 2026 00:51:47 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01a4/live/08460d70-fa37-11f1-9ac5-d55a3ed42023.jpg"
+            }
+          }
+        },
+        {
+          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+          "description": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+          "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 19 Dec 2026 23:05:29 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg"
+            }
+          }
+        },
+        {
+          "title": "I asked an AI bot to make my phone calls. Here's what happened",
+          "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+          "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 20 Dec 2026 00:40:33 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg"
+            }
+          }
+        },
+        {
+          "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+          "description": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+          "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cjy5x549lenro#2",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 20 Dec 2026 00:49:44 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png"
+            }
+          }
+        },
+        {
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "description": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife. ",
+          "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo#3",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 19 Dec 2026 20:38:17 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg"
+            }
+          }
+        },
+        {
+          "title": "The Papers: 'Labour's civil war over King' and 'The greatest gift of all'",
+          "description": "Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.",
+          "link": "https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o#3",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 20 Dec 2026 05:37:34 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/504b/live/6dea1980-fc14-11f1-b5bf-2ffb2826065f.jpg"
+            }
+          }
+        },
+        {
+          "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+          "description": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+          "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo#3",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 19 Dec 2026 10:21:20 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/018d/live/a172abe0-fb48-11f1-857b-116d6e26972c.jpg"
+            }
+          }
+        },
+        {
+          "title": "Jack Lowden would have made a tremendous Bond, says Slow Horses author",
+          "description": "Mick Herron says the actor's career will not be hindered after the 007 role went to Robert Pattinson. ",
+          "link": "https://www.bbc.co.uk/news/articles/c623j3r4g120o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c623j3r4g120o#3",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 20 Dec 2026 01:06:55 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c37/live/ebd058d0-fbad-11f1-9e45-9b61e08bd868.jpg"
+            }
+          }
+        },
+        {
+          "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+          "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+          "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o#3",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 20 Dec 2026 01:15:27 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg"
+            }
+          }
+        },
+        {
+          "title": "Serbia seeks international help to investigate factory explosion ",
+          "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+          "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo#3",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 20 Dec 2026 02:00:53 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg"
+            }
+          }
+        },
+        {
+          "title": "When is the 2026 winter solstice, and what does it mean?",
+          "description": "This year the winter solstice occurs on 21 December - but what does it mean?",
+          "link": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no#3",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 20 Dec 2026 03:20:28 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27e4/live/096cb580-ee36-11f1-9d3a-1beaa81e5006.jpg"
+            }
+          }
+        },
+        {
+          "title": "Meet the 103-year-old man mistaken for a toddler",
+          "description": "The Somerset centenarian said the issue has caused a lot of frustration and annoyance",
+          "link": "https://www.bbc.co.uk/news/articles/cqy0er9xd207o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cqy0er9xd207o#4",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Tue, 15 Dec 2026 16:21:00 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db58/live/b2022f30-f891-11f1-8c6e-a14b8e065084.jpg"
+            }
+          }
+        },
+        {
+          "title": "'We got a £25 dessert for £2.87' - the discount food shoppers out on Christmas Eve",
+          "description": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items. ",
+          "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo#4",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Tue, 15 Dec 2026 15:14:24 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2835/live/d29c48c0-f891-11f1-a177-cdd300155b36.png"
+            }
+          }
+        },
+        {
+          "title": "Friends win Christmas card competition with design inspired by their heart conditions",
+          "description": "Jack Sneddon, 10, and Charlie O'Brien, nine, were both born with hypoplastic left heart syndrome, a rare congenital condition which means the left side of the heart does not develop properly.",
+          "link": "https://www.bbc.co.uk/news/articles/cm3rg55ge7jpo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cm3rg55ge7jpo#4",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 17 Dec 2026 05:58:51 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41a0/live/3d67f9f0-f96a-11f1-8195-9b194497d3ab.jpg"
+            }
+          }
+        },
+        {
+          "title": "Missing cat found at hotel 40 miles from home",
+          "description": "Three-year-old Daisy, from Enfield in London, has been found in Tunbridge Wells by hotel staff.",
+          "link": "https://www.bbc.co.uk/news/articles/cq5y11l33d32o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/cq5y11l33d32o#4",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Thu, 17 Dec 2026 13:32:23 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cea6/live/3ace33a0-fa17-11f1-a427-531c3da5830f.jpg"
+            }
+          }
+        },
+        {
+          "title": "Download now",
+          "description": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+          "link": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/news/articles/c32l4j47275eo#6",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Wed, 30 Apr 2025 14:04:28 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf6/live/d1e71250-9509-11ee-8df3-1d2983d8814f.png"
+            }
+          }
+        },
+        {
+          "title": "A heartwarming tale of friendship, kindness and courage",
+          "description": "The story of the unlikely friendship of four characters who go on a journey together.",
+          "link": "https://www.bbc.co.uk/iplayer/episode/m001gn7t?at_mid=vucThtNA0B&at_campaign=The_Boy_the_Mole_the_Fox_and_the_Horse&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001gn7t&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Boy_the_Mole_the_Fox_and_the_Horse&at_bbc_team=BBC",
+          "guid": {
+            "_": "https://www.bbc.co.uk/iplayer/episode/m001gn7t?at_mid=vucThtNA0B&at_campaign=The_Boy_the_Mole_the_Fox_and_the_Horse&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001gn7t&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Boy_the_Mole_the_Fox_and_the_Horse&at_bbc_team=BBC#8",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 24 Dec 2023 17:00:00 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49a8/live/db4481d0-f93c-11f1-8195-9b194497d3ab.jpg"
+            }
+          }
+        },
+        {
+          "title": "Paul Mescal fights for survival in Ridley Scott’s epic sequel",
+          "description": "A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory",
+          "link": "https://www.bbc.co.uk/iplayer/episode/m00359jb?at_mid=O6k2YyDNkx&at_campaign=Gladiator_II&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m00359jb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Gladiator_II&at_bbc_team=BBC",
+          "guid": {
+            "_": "https://www.bbc.co.uk/iplayer/episode/m00359jb?at_mid=O6k2YyDNkx&at_campaign=Gladiator_II&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m00359jb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Gladiator_II&at_bbc_team=BBC#8",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Fri, 11 Dec 2026 23:18:20 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e4a/live/3d2abaf0-f94b-11f1-8195-9b194497d3ab.jpg"
+            }
+          }
+        },
+        {
+          "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+          "description": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do#9",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 20 Dec 2026 06:37:35 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "134",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg"
+            }
+          }
+        },
+        {
+          "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+          "description": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo#9",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 19 Dec 2026 22:30:48 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg"
+            }
+          }
+        },
+        {
+          "title": "Brook defended after ugly dismissal in first Test",
+          "description": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
+          "link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro#9",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 19 Dec 2026 18:09:04 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0782/live/50218ec0-fbcd-11f1-b462-6bbda1ac84cb.jpg"
+            }
+          }
+        },
+        {
+          "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+          "description": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o#9",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 19 Dec 2026 21:58:13 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg"
+            }
+          }
+        },
+        {
+          "title": "Cacace beats Ball in thriller to retain world title ",
+          "description": "Anthony Cacace retains the WBA super-featherweight title with a unanimous points win over Nick Ball following a gruelling battle in Belfast.",
+          "link": "https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o#9",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sat, 19 Dec 2026 23:39:27 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58f5/live/553e2c50-fc05-11f1-bf3e-87ac3690044f.jpg"
+            }
+          }
+        },
+        {
+          "title": "'I don't bounce any more' - Whitaker still jumping at 71",
+          "description": "At 71, showjumping legend John Whitaker reflects on 50 years of competing at the London International Horse Show and explains why retirement is not on his mind.",
+          "link": "https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o?at_medium=RSS&at_campaign=rss",
+          "guid": {
+            "_": "https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o#9",
+            "$": {
+              "isPermaLink": "false"
+            }
+          },
+          "pubDate": "Sun, 20 Dec 2026 06:08:12 GMT",
+          "media:thumbnail": {
+            "$": {
+              "width": "240",
+              "height": "135",
+              "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0676/live/f1a4ca00-fafb-11f1-ab45-c5c33df3b5a5.jpg"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
